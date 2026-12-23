@@ -1,6 +1,6 @@
 # Met-Library
 
-A desktop program for a small library, written in Java with Swing. Librarians manage books, journals, members and loans. Students search the catalogue and see their own loans and fines. University project, second year.
+A desktop program for a small library, written in Java with Swing. Librarians manage books, journals, members and loans. Students search the catalogue and see their own loans and fines.
 
 ![Catalogue window](images/catalogue.png)
 
